@@ -1,0 +1,8 @@
+{
+  "name": "scratch-pdf-parser",
+  "version": "1.0.0",
+  "main": "parse.js",
+  "dependencies": {
+    "pdf-parse": "^1.1.1"
+  }
+}

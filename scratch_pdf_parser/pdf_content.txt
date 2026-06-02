@@ -1,0 +1,1918 @@
+
+
+ 
+ 
+COURSE FEEDBACK SURVEY 
+A Project report submitted to Sri Kaliswari College (Autonomous), Sivakasi 
+Affiliated to Madurai Kamaraj University, Madurai 
+In partial fulfillment of requirement for the award of Degree of 
+BACHELOR OF SCIENCE 
+IN 
+COMPUTER SCIENCE 
+By 
+S.YUVARAJ (A12UCS088) 
+M.YOGESHWARAN (A12UCS087) 
+Under the Guidance of 
+Mrs. S. GOWSALYA, M.Sc., 
+Assistant Professor, Department of Computer Science  
+ 
+DEPARTMENT OF COMPUTER SCIENCE 
+SRI KALISWARI COLLEGE (AUTONOMOUS) 
+(RE-ACCREDITED WITH 'A+' GRADE (4
+th
+ Cycle) BY NAAC with CGPA 3.41) 
+SIVAKASI-626 130 
+APRIL 2025 
+
+ 
+ 
+ 
+CERTIFICATE 
+ 
+It is certified that the project report entitled “COURSE FEEDBACK SURVEY” 
+being submitted  to  the Sri  Kaliswari  College  (Autonomous),  Sivakasi  in  partial  fulfillment  for 
+the award of degree of Bachelor of Science in Computer Science is a record of project work done 
+by S.YUVARAJ(A12UCS088) and M.YOGESHWARAN(A12UCS087) in  Department  of 
+Computer Science, Sri Kaliswari College (Autonomous), Sivakasi under my supervision 
+ 
+ 
+ 
+Signature of the Guide                                                          Signature of the Head 
+Mrs. S. Gowsalya, M.Sc.,                                         Mrs. L. Priya, M.Sc., M.Phil. 
+Assistant Professor,                            Head of the Department, 
+Department of Computer Science                                         Department of Computer Science  
+Sri Kaliswari College (Autonomous),                         Sri Kaliswari College (Autonomous), 
+Sivakasi.                             Sivakasi. 
+ 
+ 
+Evaluated their performance at Viva-Voce on __________ 
+ 
+INTERNAL EXAMINER                          EXTERNAL EXAMINER 
+
+ 
+ 
+DECLARATION 
+ 
+                      We hereby declare that this project titled “COURSE FEEDBACK SURVEY” is 
+a   record   of   original   project   work   done   by   us   under   supervision   and   guidance   of                                   
+Mrs. S. Gowsalya, M.Sc., Assistant Professor, Department of Computer Science, for the partial 
+fulfillment  of  the  requriement  for  the  Degree  of  Bachelor  of  Science  in  Computer  Science,              
+Sri Kaliswari College (Autonomous) during the academic year 2024-2025. 
+                       
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Place: Sivakasi  Signature of the Student 
+Date:         (S.YUVARAJ) 
+        (M.YOGESHWARAN) 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ACKNOWLEDGEMENT 
+ 
+It is our pleasant privilege to place our sincere gratitude to one and all who inspired and 
+helped us in this endeavor.  
+First and foremost, we submit our humble to the almighty for showing his blessings and 
+strengthening us to make this report successful. We heartily express our sincere gratitude to our 
+beloved   Principal, Dr.P.K.Balamurugan,   MBA.,   M.Phil.,   Ph.D.,   NET, providing   the 
+opportunity to carry out this report.  
+We  sincerely  express  my  gratitude  to  Assistant  Professor Mrs.L.Priya,  M.Sc.,  M.Phil., 
+Department Computer Science for the knowledgeable tips rendered by her to us in this process of 
+completing this project.  
+We  feel  honoured  and  elated  to  have  worked  under  the  guidance  of Mrs.S.Gowsalya, 
+M.Sc., Department of Computer Science for providing us valuable and moral support.  
+We feel happy indebted to all Faculty Members of Department of Computer Science, Sri 
+Kaliswari  College  (Autonomous),  Sivakasi,  for  providing  us  with  support, inspiration  and 
+suggestion needed to do this project  
+We convey our hearty thanks to our parents and friends for their timely help and support 
+throughout our course of study. Once again, we express our inexplicable affectionate gratitude to 
+our beloved parents. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+CONTENTS 
+ 
+ 
+Chapter Name of the Chapter Page 
+ 
+List of Figures 
+List of Table 
+ 
+Vi 
+vii 
+1.          Introduction 
+ 
+ 
+ 
+1.1 Introduction 1  
+2.          Analysis  
+  
+ 
+2.1 Existing System 2 
+ 
+2.2 Proposed system 3 
+ 
+2.3 System Requirements 4 
+ 
+2.4 About the software 5 
+ 
+3. 
+ 
+Design 
+ 
+ 
+ 
+3.1 DFD 
+ 
+18 
+ 
+3.2 Database Design 21 
+ 
+4. 
+ 
+Implementation 
+ 
+ 
+ 
+4.1 Project Description 
+ 
+27 
+ 
+4.2.Module Description 28 
+5. 
+Testing 29 
+ 
+Test case Scenario 34 
+6. 
+Conclusion 39 
+7. 
+Future Enhancement 40 
+ 
+APPENDIX 
+ 
+A.1  Sample Coding 
+A.2  Screen shots 
+ 
+BIBLIOGRAPHY/WEBLIOGRAPHY 
+ 
+ 
+41 
+50 
+ 
+54 
+
+ 
+ 
+List of Figures 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Figure No Name of the Figure Page 
+ 
+A.2.1. 
+ 
+Login page 
+ 
+ 
+50 
+ 
+ 
+A.2.2. 
+ 
+ 
+Admin page 
+ 
+50 
+ 
+ 
+A.2.3. 
+ 
+Staff page 
+ 
+ 
+51 
+ 
+ 
+A.2.4. 
+ 
+Course question table 
+ 
+ 
+51 
+ 
+A.2.5. 
+ 
+ 
+Add question 
+ 
+52 
+ 
+A.2.6. 
+ 
+ 
+Student page 
+ 
+52 
+ 
+A.2.7 
+ 
+ 
+Course table 
+ 
+53 
+ 
+A.2.8 
+ 
+ 
+Student table 
+ 
+53 
+
+ 
+ 
+List of Table 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Table No Name of the Table Page 
+ 
+3.2.1. 
+ 
+User 
+ 
+ 
+21 
+ 
+ 
+3.2.2. 
+ 
+ 
+Staff 
+ 
+22 
+ 
+ 
+3.2.3. 
+ 
+Department 
+ 
+ 
+22 
+ 
+ 
+3.2.4. 
+ 
+Student 
+ 
+ 
+23 
+ 
+3.2.5. 
+ 
+ 
+Question 
+ 
+24 
+ 
+3.2.6. 
+ 
+ 
+Course 
+ 
+25 
+ 
+3.2.7 
+ 
+ 
+Feedback 
+ 
+26 
+
+ 
+ 
+ABSTRACT 
+   The  Course  Feedback  System  is  designed  to  collect  student  feedback  on  the 
+courses they study. This system allows students to express their opinions about different aspects 
+of a course, such as teaching quality, course content, and overall learning experience. 
+For  staff  and  administrators,  this  system  provides  a  way  to  track  which  students  have 
+submitted  feedback  and  which  ones  have  not.  This  ensures  that  every  student  gets  a  chance  to 
+share their thoughts, making the feedback process complete and fair. 
+The  system  displays  feedback  results  in  graphical  formats  such  as  bar  charts,  making  it 
+easier for faculty to understand which courses are performing well and which need improvement. 
+Staff  members  also  have  the  ability  to  add,  update,  or  delete  questions in  the  feedback  form, 
+allowing them to customize it based on specific requirements. 
+The  project  is  developed  using  HTML  and  CSS  for  the  frontend  to  ensure  a  simple  and 
+user-friendly  interface.  The  backend  is  built  using  PHP,  which  manages  form  validation, data 
+storage,  and  retrieval  from  the  database.  This  combination  allows  for  secure  and  efficient 
+handling of feedback data. 
+The  system  is  designed  to  be  easy  to  use  for  both  students  and  staff.  It  provides  clear 
+navigation, making it simple for students to submit feedback and for staff to analyze responses. 
+The overall goal of this system is to make the feedback process efficient, structured, and useful 
+for improving course quality and enhancing the learning experience.     
+
+CHAPTER-1                      INTRODUCTON 
+ 
+COURSE FEEDBACK SURVEY 1 
+1.1 INTRODUCTION 
+The Course Feedback Survey project is designed to make it easier and more efficient for 
+students  to  share  their  opinions  about  the  courses  they  study.  Instead  of  using  paper-based 
+feedback  forms,  this  system  digitalizes  the  entire  process,  making  it  more  organized  and 
+accessible. 
+This  system  allows  students  to  submit  feedback  about  their  courses,  including  their 
+learning  experience,  teaching  quality,  and  course  materials.  The  feedback  provided  by  students 
+helps   faculty   and   administrators   understand   what   is   working   well   and what   areas   need 
+improvement.  By  analyzing  this  feedback,  institutions  can  enhance  teaching  methods,  update 
+course content, and improve overall student satisfaction. 
+The  user-friendly  interface  ensures  that  students  can  quickly  submit  feedback,  and  staff 
+can  easily  review  responses.  The  system  automatically  processes  the  feedback  and  presents  the 
+results  in  graphical  formats,  such  as  bar  charts,  making  it  simple  for  faculty  to  analyze  trends, 
+track student engagement, and evaluate course effectiveness. 
+With this  system,  educational  institutions  can  continuously  improve  their  courses  based 
+on  real  student  opinions.  It  also  saves  time  for  both  students  and  staff,  as  all  data  is  stored 
+securely in a structured and easily accessible format. 
+By using this Course Feedback Survey, colleges and universities can ensure that students 
+have a voice in their education while also maintaining high-quality teaching standards. 
+ 
+
+CHAPTER-2                  ANALYSIS 
+ 
+COURSE FEEDBACK SURVEY 2 
+2.1 EXISTING SYSTEM 
+In  the  Existing  System, the managing  of  courses  and  feedback  is  done  manually with 
+simple tools. The System has basic data Analysis, limited user roles and weak visual feedbacks. 
+It's  hard  to  track  students  who  has  submitted  feedback. In  many  colleges,  feedback  is  collected 
+using paper forms or Excel sheets, which has many problems: 
+➢  Slow Process – Manually collecting and checking feedback takes time. 
+➢  No Security – Paper feedback can be lost, damaged, or changed. 
+➢  Difficult to Analyze – No automatic charts or reports for analysis. 
+➢  Errors in Data Entry – Manual feedback entry can have mistakes. 
+➢  Tracking Issues – Hard to check which students have submitted feedback. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+CHAPTER-2                  ANALYSIS 
+ 
+COURSE FEEDBACK SURVEY 3 
+2.2 PROPOSED SYSTEM 
+In  the  Proposed  System, we  can  Add,  Update,  Delete  questions. It  has  clear  roles  for 
+users and the resultant feedback will be in the form of charts. It is used to track students feedback 
+submission easily and analyze the data better. The Course Feedback System is a fully digital and 
+automated platform that solves these problems. 
+➢ Students can log in and see their courses. They submit their feedback form. 
+➢ Staff can log in and see the feedback for their assigned subjects. 
+➢ Admin can manage courses, users, and track feedback submission. 
+➢ Feedback reports are generated as bar charts, Excel, and PDF files. 
+Advantages of the New System: 
+➢ Fast & Paperless – No need for manual feedback collection. 
+➢ Secure & Reliable – Feedback is stored safely in the database. 
+➢ Automatic Reports – Creates Excel report instantly. 
+➢ Easy Tracking – Shows which students have completed feedback. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+CHAPTER-2                  ANALYSIS 
+ 
+COURSE FEEDBACK SURVEY 4 
+2.3 SYSTEM REQUIREMENTS 
+HARDWARE:  
+Processor : Intel i3 processor 
+Hard Disk : 500GB 
+ RAM  : 4GB RAM 
+SOFTWARE: 
+OS    : Windows 7 or Above 
+Frontend  : HTML, CSS 
+Backend  : PHP, MySQL 
+Web Server (XAMPP): Apache 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+CHAPTER-2                  ANALYSIS 
+ 
+COURSE FEEDBACK SURVEY 5 
+2.4 ABOUT OF THE SOFTWARE 
+  
+2.4.1 Operating System 
+ Microsoft  announced  Windows  10  in  September  2014  and  the  next  month  made  a 
+technical  preview  of  the  OS  available  to  a  select  group  of  users  called  Windows  Insiders. 
+Microsoft released Windows 10 to the general public in July 2015. Overall, users and IT experts 
+consider Windows 10 to be much more enterprise-friendly than Windows 8 because of its more 
+traditional   interface,   which   echoes   the   desktop-friendly   layout   of   Windows   7.   Improved 
+performance  over  past  versions  of  Windows,  as  well  as  effective  search  capabilities  and  the 
+integration of Cortana, also helped the operating system gain support. 
+The  Windows  10  Anniversary  Update,  which  came  out  in  August  2016,  made  some 
+visual alterations to the task bar and Start Menu.  It also introduced browser  extensions in Edge 
+and gave users access to Cortana on the lock screen. 
+In  April  2017,  Microsoft  released  the  Windows  10  Creators  Update,  which  made 
+Windows Hello's facial recognition technology faster and allowed users to save tabs in Microsoft 
+Edge to view later. 
+The  Windows  10  Fall  Creators  Update  debuted  in  October  2017,  adding  Windows 
+Defender  Exploit  Guard  to  protect  against  zero-day  attacks.  The  update  also  allowed  users  and 
+IT  to  put  applications  running  in  the  background  into  energy-efficient  mode  to  preserve  battery 
+life and improve performance. 
+In  August  2019,  rather  than  staying  with  the  "Tablet  Mode"  option,  Microsoft  began 
+experimenting  with  different  virtual  keyboard  and  desktop  setups  for  convertible  device  user 
+interfaces. 
+ 
+ 
+
+CHAPTER-2                  ANALYSIS 
+ 
+COURSE FEEDBACK SURVEY 6 
+Speed: 
+On default, Windows 10 is designed in a way that is faster than its previous versions. The 
+boot  time  and  shutdown  time  is  much  lesser  compared  to  Windows  8  and  other  versions.  The 
+process of booting is made faster by disabling unnecessary startup processes and by eliminating 
+bloatware.  
+Security: 
+Microsoft  makes  sure  that  Windows  10  is  safer  in  all  the  ways.  The  authentication 
+methods  are  much  improved  than  before.  Third  parties  cannot  easily  crack  a  password.  Even 
+other  authentication  methods  like  face  recognition  and  finger  print  scanning  is  made  tighter. 
+Encryption type of protection is also present in Windows 10.  
+       Windows  10  uses  a  BitLocker  encryption  program  to  encrypt  whatever  the  file  the  PC 
+identifies as malicious. And similar to previous versions, Windows 10 is also incorporated with 
+the Windows Defender Antivirus protection which ensures that your PC is even more secure. So 
+cybercriminals cannot easily infect a virus.  
+Web browser: 
+Microsoft introduced a new web browser with Windows 10 called Microsoft Edge which 
+came  as  an  alternative  to  Windows  Explorer.  The  new  Edge  browser  includes  many  features 
+which  makes  it  one  of  the  finest  browsers  ever  developed.  The  browser  has  well  improved  in 
+terms  of  page  layout,  extensions  and  privacy.  Additionally,  Cortana  voice  assistant  is  also 
+incorporated inside the browser to allow users to search using the voice command. 
+Gaming: 
+Microsoft Windows 10 is equipped with DirectX 12 which promises to enhance  gaming 
+experience.  Gamers  using  DirectX  12  has  experienced  significant  improvements  in  gaming. 
+Most games are able to achieve higher frame rates. So, whatever the gaming title you choose to 
+play,  you  can  assure  that  it  will  run  smoothly  in  the  operating  system  (But  only  under  the 
+condition of having a powerful graphics card). 
+
+CHAPTER-2                  ANALYSIS 
+ 
+COURSE FEEDBACK SURVEY 7 
+Switching Apps: 
+Switching  apps  in  Windows  10  is  made  easier  using  a  feature  known  as  task  view.  Al 
+though this feature is present on the previous versions still this is something new in Windows 10. 
+Users  will  be  able  to  switch  between  different  tasks  by  pressing  Alt  +  Tab  key.  There  is  one 
+more thing that can be done : you can add another task to the desktop. 
+ 
+2.4.2 FRONT END 
+HTML (Hypertext Markup Language): 
+ 
+ 
+Introduction: 
+HTML (Hypertext Markup Language) is the standard markup language used to create and 
+design web pages. It provides a structured and semantic way to define the content and layout of 
+web  documents.  HTML  elements  are  composed  of  tags  that  describe  the  purpose  of  each 
+element, such as headings, paragraphs, links, images, and forms. 
+Functionality: 
+Structure: HTML defines the structure of a web page by organizing content into elements 
+such as headings, paragraphs, lists, and tables. 
+Semantics:  HTML  provides  semantic  markup  to  indicate  the  meaning  and  purpose  of  content 
+elements, improving accessibility and search engine optimization (SEO). 
+
+CHAPTER-2                  ANALYSIS 
+ 
+COURSE FEEDBACK SURVEY 8 
+Hyperlinking: HTML allows the creation of hyperlinks to link to other web pages, resources, 
+or sections within the same page. 
+• Forms:  HTML  supports  the  creation  of  interactive  forms  for  user  input,  such  as  text 
+fields, checkboxes, radio buttons, and dropdown menus. 
+• Multimedia:  HTML  enables  the  embedding  of  multimedia  content,  such  as  images, 
+videos, and audio files, into web pages. 
+• Accessibility:  HTML  includes  features  for  enhancing  accessibility,  such  as  alt  attributes 
+for  images,  semantic  elements  for  structuring  content,  and  ARIA  roles  for  describing 
+interactive elements to assistive technologies. 
+Advantages: 
+Standardized:  HTML  is  a  standardized  language  with  well-defined  syntax  and  rules, 
+ensuring consistency and compatibility across different web browsers and platforms. 
+Easy  to  Learn:  HTML  has  a  simple  and  straightforward  syntax,  making  it  easy  for 
+beginners to learn and understand. 
+• Interoperability:  HTML  integrates  seamlessly  with  other  web  technologies  such  as CSS 
+and JavaScript, enabling rich and interactive web experiences. 
+• Accessibility:   HTML   provides   features   for   enhancing   accessibility,   improving   the 
+usability of web content for users with disabilities. 
+• SEO  Friendly:  HTML  supports  semantic  markup,  allowing search  engines  to  better 
+understand and index web page content, which can improve search engine rankings. 
+• Lightweight: HTML documents are lightweight and load quickly, making them ideal for 
+optimizing website performance and user experience. 
+ 
+
+CHAPTER-2                  ANALYSIS 
+ 
+COURSE FEEDBACK SURVEY 9 
+CSS (Cascading Style Sheets): 
+Introduction: 
+CSS  (Cascading  Style  Sheets)  is  a  style  sheet  language  used  to  control  the 
+presentation and layout of HTML documents. It allows developers to define styles, such 
+as  colors,  fonts,  spacing,  and  positioning,  to  enhance  the  appearance  of  web  pages  and 
+create visually appealing designs. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Functionality: 
+• Styling:  CSS  enables  the  styling  of  HTML  elements,  including  text,  backgrounds, 
+borders, margins, padding, and positioning. 
+• Layout: CSS provides mechanisms for creating responsive layouts, adjusting the size and 
+position of elements based on viewport dimensions and device characteristics. 
+• Typography: CSS allows the customization of fonts, font sizes, font weights, line heights, 
+and text alignment to enhance readability and aesthetics. 
+• Colors and Backgrounds: CSS enables the specification of colors and background images 
+for elements, enhancing visual appeal and brand consistency. 
+• Animations  and  Transitions:  CSS  supports  animations  and  transitions  to  create  dynamic 
+and interactive effects, such as fades, slides, and rotations. 
+• Media Queries: CSS allows the creation of media queries to apply different styles based 
+on device characteristics, such as screen size, resolution, and orientation. 
+
+CHAPTER-2                  ANALYSIS 
+ 
+COURSE FEEDBACK SURVEY 10 
+Advantages: 
+Separation  of  Concerns:  CSS separates  the  presentation  layer  from  the  content  layer, 
+making it easier to maintain and update styles without affecting the underlying HTML structure. 
+Reusability:  CSS  allows  the  creation  of  reusable  styles,  such  as  classes  and  IDs,  which 
+can be applied to multiple elements throughout a web page or across different pages. 
+Consistency: CSS promotes consistency in design and layout, ensuring that styling rules 
+are applied uniformly across a website or web application. 
+Performance: CSS files can be cached by web browsers, reducing page load times and improving 
+website performance by minimizing the need for repeated style downloads. 
+Flexibility:  CSS  provides  a  wide  range  of  styling  options  and  properties,  giving  developers  the 
+flexibility to create diverse and customized designs for web pages. 
+ 
+2.4.3 BACK END 
+PHP (Hypertext Preprocessor) 
+ 
+PHP is  a server-side  scripting language  designed  for web  development but  also  used  as 
+a general-purpose  programming  language.  Originally  created  by Rasmus  Lerdorf in  1994, the 
+PHP reference  implementation is  now  produced  by  the  PHP  Group. PHP  originally  stood 
+for Personal   Home   Page, but   it   now   stands   for   the recursive acronym PHP:   Hypertext 
+Preprocessor.  
+PHP  code  may  be  embedded  into HTML code,  or  it  can  be  used  in  combination  with 
+various web template systems, web content management system and web frameworks. PHP code 
+is  usually  processed  by  a  PHP interpreter implemented  as  a  module in  the  web  server  or  as 
+a Common  Gateway  Interface (CGI)  executable.  The  web  server  combines the  results  of  the 
+interpreted  and executed PHP code, which may  be any type of data, including images,  with the
+
+CHAPTER-2                  ANALYSIS 
+ 
+COURSE FEEDBACK SURVEY 11 
+generated web page. PHP code may also be executed with a Command Line Interface (CLI) and 
+can  be  used  to  implement standalone graphical  applications.  The  standard  PHP  interpreter, 
+powered  by  the Zend  Engine,  is free  software released  under  the PHP  License.  PHP  has  been 
+widely   ported   and   can   be   deployed   on   most   web   servers   on   almost   every operating 
+system and platform, free of charge.  
+ 
+The PHP language evolved without a written formal specification or standard until 2014, 
+leaving  the  canonical  PHP  interpreter  as  a de  facto standard.  Since  2014  work  has  gone  on  to 
+create a formal PHP specification. PHP web development means developing websites  
+ 
+and dynamic  web  pages  using  the  versatile  and  capable  server-side  scripting  language, 
+PHP. It offers a plethora of benefits. Not only is it open-source but also feature-rich and has all 
+the  functionality  that  a  proprietary  or  paid  scripting  language  would  offer.  Here  are  a  few 
+benefits that have made PHP web development so sought after.  
+Benefits of PHP 
+Free of Cost 
+PHP  is  open  source  and  is  developed  and  updated  by  a  community  of  developers  from 
+around the globe. Therefore, all its components are free to use and distribute. 
+Capable 
+It can be used to design any type of website and can handle websites with a lot of traffic. 
+Facebook,  Twitter,  Wikipedia  and  many  other  very  widely  visited  websites  use  it  as  their 
+framework.  Because  it  is  server-side  scripting,  it can  do  anything  that  other  Common  Gateway 
+Interface CGI programs can do. 
+Easy 
+It  has  a  readable  and  easily  understandable  syntax.  Its  code  is  embedded  in  the  HTML 
+source  code  and  it  is  based  on  C/C++.  Therefore,  it  is  very  familiar  and  programmers  are  very 
+comfortable coding with it. 
+Platform Independent 
+It  can  be  run  on  all  major  operating  systems  like  Linux,  UNIX,  Mac  OS  and  Windows.
+
+CHAPTER-2                  ANALYSIS 
+ 
+COURSE FEEDBACK SURVEY 12 
+ 
+Supports all major web servers & databases 
+It  supports  all  major  web  servers  like  Apache,  Microsoft  IIS,  Netscape,  personal  web 
+server,  iPlanet  server,  etc.  It  supports  all  major  databases  including  MySQL,  dBase,  IBM  DB2, 
+InterBase, FrontBase, ODBC, PostgreSQL, SQLite, etc,. 
+Faster developments 
+            It uses its own memory space and thus decreases the loading time and workload from the 
+server.   The   processing   speed   is   fast   and   web   applications   like   Ecommerce,   (Customer 
+Relationship Management) CRM,  (content  management  system)  CMS  and  Forums  are  also 
+developed faster by it. 
+Secure 
+It has multiple layers of security to prevent threats and malicious attacks. 
+ 
+XAMPP 
+              XAMPP  is  a  free  and  open-source  cross-platform  web  server  solution  stack  package 
+developed  by  Apache  Friends,  consisting  mainly  of  the  Apache  HTTP  Server,  MariaDB 
+database, and interpreters for scripts written in the PHP and Perl programming languages.Since 
+most   actual   webserver   deployments   use   the   same   components   as   XAMPP,   it   makes 
+transitioning from a local test server to a live server possible. XAMPP’s ease of deployment 
+means a WAMP or LAMP stack can be installed quickly and simply on an operating systemby 
+a  developer,  with  the  advantage  that  common  add-in  applications  such  as  WordPress  and 
+Joomla! Can also be installed with similar ease using Bantam. 
+Features 
+                XAMPP is regularly updated to the latest releases of Apache, MariaDB, PHP and Perl. 
+It also  comes  with  a  number  of  other  modules,  including  OpenSSL,  phpMyAdmin,  MediaWiki, 
+Joomla, WordPress and more. Self-contained, multiple instances of XAMPP can exist on a single 
+computer, and any given instance can be copied from one computer to another. XAMPP is offered 
+in both a full and a standard version(Smaller version).     
+
+CHAPTER-2                  ANALYSIS 
+ 
+COURSE FEEDBACK SURVEY 13 
+MYSQL 
+ 
+ A  database  management,  or  DBMS,  gives  the  user  access  to  their  data  and  helps  them 
+transform the data into information. Such database management systems include dBase, paradox, 
+IMS,  MYSQL  Server  and  MYSQL  Server.  These  systems  allow  users  to  create,  update  and 
+extract information from their database. A database is a structured collection of data.  Data refers 
+to  the  characteristics  of  people,  things  and  events.  MYSQL  Server  stores  each  data  item  in  its 
+own  fields.  In  MYSQL  Server,  the  fields  relating  to  a  particular  person,  thing  or  event  are 
+bundled together to form a single complete unit of data, called a record (it can also be referred to 
+as  raw  or  an  occurrence).  Each  record  is  made  up  of  a  number  of  fields.  No  two  fields  in  a 
+record can have the same field name.   
+During an MYSQL Server Database design project, the analysis of your business needs identifies 
+all  the  fields  or  attributes  of  interest.  If  your  business  needs  change  over  time,  you  define  any 
+additional fields or change the definition of existing fields. 
+MYSQL Server Tables 
+ MYSQL  Server  stores  records  relating  to  each  other  in  a  table.  Different  tables  are 
+created  for  the  various  groups  of  information.  Related  tables  are  grouped  together  to  form  a 
+database. 
+Data Abstraction 
+A  major  purpose  of  a  database  system  is  to  provide  users  with  an  abstract  view  of  the 
+data.  This system hides certain details of how the data is stored and maintained. Data abstraction 
+is divided into three levels.    
+
+CHAPTER-2                  ANALYSIS 
+ 
+COURSE FEEDBACK SURVEY 14 
+1. Physical level: This is the lowest level of abstraction at which one describes how the data are 
+actually stored. 
+2.  Conceptual  Level: At  this  level  of database  abstraction  all  the  attributed  and  what  data  are 
+actually stored is described and entries and relationship among them. 
+3.  View  level: This  is  the  highest  level  of  abstraction  at  which  one  describes  only  part  of  the 
+database. 
+ 
+Basic MySQL: 
+Section1: Getting started with MySQL 
+• Installing  MySQL  database  server – show  you  step  by  step  how  to  install  MySQL 
+database server on your computer. 
+• Downloading  MySQL  sample  database – introduce  you  to  a  MySQL  sample  database 
+named classic  models. We  also  provide  you  links  for  downloading  the  sample  database 
+and its diagrams. 
+• Loading the sample database into your own MySQL database server – walk you through 
+steps  of  how  to  load  the classic  models sample  database  into  your  MySQL  database 
+server for practicing. 
+Section2: Querying data 
+This  section  helps  you  how  to  query  data  from  the  MySQL  database  server.  Start  with  a 
+simple SELECT statement that allows you to query data from a single table. 
+• SELECT – show  you  how  to  use  simple SELECT statement  to  query  the  data  from  a 
+single table. 
+Section3: Sorting data 
+• ORDER BY – show you how to sort the result set using ORDER BY clause. The custom 
+sort order with the FIELD function will be also covered. 
+ 
+ 
+ 
+
+CHAPTER-2                  ANALYSIS 
+ 
+COURSE FEEDBACK SURVEY 15 
+Section4: Filtering data 
+• WHERE – learn  how  to  use  the WHERE clause  to  filter  rows  based  on  specified 
+conditions. 
+• SELECT DISTINCT – show you how to use the DISTINCT operator in 
+the SELECT statement to eliminate duplicate rows in a result set. 
+• AND – introduce  you  to  the AND operator  to  combine  Boolean  expressions  to  form  a 
+complex condition for filtering data. 
+• OR– introduce  you  to  the OR operator  and  show  you  how  to  combine  the OR operator 
+with the AND operator to filter data. 
+• IN – show  you how to use the IN operator in the WHERE clause to determine if a value 
+matches any value in a list or a sub query. 
+• BETWEEN – show you how to query data based on a range using BETWEEN operators. 
+• LIKE – provide you with technique to query data based on a specific pattern. 
+• LIMIT – use LIMIT to constrain the number of rows returned by SELECT statement 
+• IS NULL – test whether a value is NULL or not by using IS NULL operator. 
+Section5: Joining tables 
+• Table & Column Aliases – introduce you to table and column aliases. 
+• Joins  – give you an overview of joins supported in MySQL including inner join, left join, 
+and right join. 
+• INNER JOIN – query rows from a table that has matching rows in another table. 
+• LEFT JOIN – return all  rows from the left table  and matching rows  from the right table 
+or null if no matching rows found in the right table. 
+• RIGHT JOIN – return all rows from the right table and matching rows from the left table 
+or null if no matching rows found in the left table. 
+• CROSS JOIN – make a Cartesian product of rows from multiple tables. 
+• SELF-JOIN – Join a table to it using table  alias and connect rows within the same table 
+using inner join and left join. 
+
+CHAPTER-2                  ANALYSIS 
+ 
+COURSE FEEDBACK SURVEY 16 
+Section6: Grouping data 
+• GROUP   BY – show   you   how   to   group   rows   into   groups   based   on   columns   or 
+expressions. 
+• HAVING – filter the groups by a specific condition. 
+• ROLLUP – generate  multiple  grouping  sets  considering  a  hierarchy  between  columns 
+specified in the GROUP BY clause. 
+ Section7: Subqueries 
+• Subquery – show  you  how  to  nest  a  query  (inner  query)  within  another  query  (outer 
+query) and use the result of the inner query for the outer query. 
+• DERIVED  TABLE – introduce  you  to  the  derived  table  concept  and  show  you  how  to 
+use it to simplify complex queries. 
+• EXISTS – test for the existence of rows. 
+Section 8: Common Table Expressions 
+• COMMON  TABLE  EXPRESSION  or  CTE – explain  you  the  common  table  expression 
+concept and show you how to use CTE for querying data from tables. 
+• RECURSIVE CTE – use the recursive CTE to traverse the hierarchical data. 
+Section 9: Set operators 
+• UNION  and  UNION  ALL – combine  two  or  more  result  sets  of  multiple  queries  into  a 
+single result set. 
+• INTERSECT – show you a couple of ways to simulate the INTERSECT operator. 
+• MINUS – explain to you the SQL MINUS operator and show you how to simulate it. 
+   
+ 
+Section 10: Modifying data in MySQL 
+In  this  section,  you  will  learn  how  to  insert,  update,  and  delete  data  from  tables  using  various 
+MySQL statements.   
+
+CHAPTER-2                  ANALYSIS 
+ 
+COURSE FEEDBACK SURVEY 17 
+• INSERT – use various forms of the INSERT statement to insert data into a table. 
+• INSERT Multiple Rows – insert multiple rows into a table. 
+• INSERT INTO SELECT – insert data into a table from the result set of a query. 
+• INSERT  IGNORE  – explain  you the INSERT  IGNORE statement that inserts rows into 
+a table and ignores rows that cause errors. 
+• UPDATE – learn  how  to  use UPDATE statement  and  its  options  to  update  data  in 
+database tables. 
+• UPDATE   JOIN – show   you   how   to   perform   cross-table   update   using UPDATE 
+JOIN statement with INNER JOIN and LEFT JOIN. 
+• DELETE – show you how to use the DELETE statement to delete rows from one or more 
+tables. 
+• ON DELETE CASCADE – learn how to use ON DELETE CASCADE referential action 
+for  a  foreign  key  to  delete  data  from  a  child  table  automatically  when  you  delete  data 
+from a parent table. 
+• DELETE JOIN – show you how to delete data from multiple tables. 
+• REPLACE – learn  how  to  insert  or  update  data  depends  on  whether  data  exists  in  the 
+table or not. 
+• PREPARED  STATEMENT – show  you  how  to  use  the  prepared  statement  to  execute  a 
+query. 
+Section 11: MySQL transaction 
+• TRANSACTION – learn about MySQL transactions, and how to 
+use COMMIT and ROLLBACK to manage transactions in MySQL. 
+• TABLE LOCKING – learn how to use MySQL locking for cooperating table access  
+between sessions. 
+          
+
+CHAPTER-3                       DESIGN 
+ 
+COURSE FEEDBACK SURVEY 18 
+3.1 Data Flow Diagram 
+ 
+              A  Data  Flow  Diagram(DFD)  is  a  traditional  visual  representation  of  the  information 
+flows  within  a  system.  A  neat  and  clear  DFD  can  depict  the  amount  of  the  system  requirement 
+graphically. It can be manual, automated, or a combination of both. 
+             It Show how data enters and leaves the system, what changes the information, and where 
+data is stored.  
+             The objective of a DFD is to show the scope and boundaries of the system as a whole. It 
+may be used as a communication tool between a system analyst and any person who play a part 
+in the order that acts as a starting point for redesigning a system. The DFD is also called as a data 
+flow graph or bubble chart. 
+External Entity 
+                An external entity,  which are also known as terminators, sources, sinks, or actors, are 
+an  outside  system  or  process  that  sends  or  receives  data  to  and  from  the  diagrammed  system. 
+They’re  either  the  sources  or  destinations  of  information,  so  they’re  usually  placed  on  the 
+diagram’s edges. External entity symbols are similar across models except for unified,  which 
+uses a stick-figure drawing instead of a rectangle, circle, or square. 
+ 
+ 
+ 
+ 
+ 
+ 
+
+CHAPTER-3                       DESIGN 
+ 
+COURSE FEEDBACK SURVEY 19 
+                      Level 1 DFD 
+ 
+  
+student page  
+  
+ 
+        
+ 
+ 
+ 
+ 
+  
+       
+ 
+ 
+ 
+1.2 Admin                
+login 
+Admin page 
+  Assign staff 
+for new course  
+Create new 
+login 
+Submit the 
+form 
+View 
+feedback 
+result 
+1.1 Student 
+login 
+1.2  
+1.3  
+Fill their 
+feedback 
+
+CHAPTER-3                       DESIGN 
+ 
+COURSE FEEDBACK SURVEY 20 
+ 
+ 
+  
+ 
+  
+       
+ 
+ 
+ 
+ 
+ 
+1.3 Staff                
+login 
+Staff page 
+View student 
+has submitted 
+or not 
+View 
+feedback 
+result 
+ 
+  Add, update 
+and delete 
+question 
+
+CHAPTER-3                       DESIGN 
+ 
+COURSE FEEDBACK SURVEY 21 
+3.2 Database Design 
+3.2.1)Users 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Field Type Null Key 
+Id Int No Primary 
+Username Varchar(30) No No 
+Password Varchar(30) No No 
+Role Enum( 
+student, staff, 
+admin) 
+No No 
+
+CHAPTER-3                       DESIGN 
+ 
+COURSE FEEDBACK SURVEY 22 
+3.2.2)Staff 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+3.2.3)Department 
+ 
+Field Type Null Key 
+deptid Varchar (30) No Primary 
+deptname Varchar (30) No No 
+ 
+ 
+ 
+ 
+Field Type Null Key 
+Staffid Varchar(30) No Primary 
+Staffname Varchar(30) No No 
+Deptid Varchar(30) No Foreign 
+
+CHAPTER-3                       DESIGN 
+ 
+COURSE FEEDBACK SURVEY 23 
+3.2.4)Student 
+Field Type Null Key 
+studentid Varchar (30) No Primary 
+studentname Varchar (30) No No 
+class Varchar (30) No No 
+Deptid Varchar (30) No Foreign 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+CHAPTER-3                       DESIGN 
+ 
+COURSE FEEDBACK SURVEY 24 
+3.2.5)Question 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Field Type Null Key 
+Id Int No Primary 
+courseid Varchar(30) No Foreign 
+Question_text Varchar(30) No No 
+ 
+Role Enum( student, staff, 
+admin) 
+No No 
+ 
+ 
+
+CHAPTER-3                       DESIGN 
+ 
+COURSE FEEDBACK SURVEY 25 
+3.2.6)Course 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Field Type Null Key 
+Courseid Varchar (30) No Primary 
+Coursename Varchar (30) No No 
+Deptid Varchar (30) No Foreign 
+Semester Int No No 
+Staffid Varchar (30) No Foreign 
+
+CHAPTER-3                       DESIGN 
+ 
+COURSE FEEDBACK SURVEY 26 
+3.2.7)Feedback 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Field Type Null Key 
+Id Int No Primary 
+studentid Varchar(30) No Foreign 
+Questionid Varchar(30) No Foreign 
+Opton Enum( Excellent,Very Good, 
+Good, Not Bad) 
+No No 
+
+CHAPTER-4      IMPLEMENTATION 
+ 
+COURSE FEEDBACK SURVEY 27 
+4.1 Project Description 
+ 
+The  Course  Feedback  System  is  designed  to  collect  and  analyze  student  feedback 
+efficiently.   It   is   implemented   using   PHP for   backend   processing,   MySQL   for   database 
+management,  and  HTML/CSS  for  the  frontend.  The  system  provides  a  structured  approach  for 
+students to submit feedback, staff to manage feedback questions, and administrators to generate 
+reports and track feedback submissions. 
+The  system  ensures  security  through  user  authentication,  allowing  only  authorized  users 
+to  access  respective  functionalities.  Students  can  log  in  using  their  registration  number,  submit 
+feedback  for  their  enrolled  courses,  and  view  their  submission  history.  Staff  members  can  add, 
+update,  and  delete  feedback  questions,  while  administrators  can  oversee  the  feedback  process 
+and extract reports. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+CHAPTER-4      IMPLEMENTATION 
+ 
+COURSE FEEDBACK SURVEY 28 
+4.2 Module Description 
+1. User Authentication Module: 
+This module manages login and registration for students, staff, and admins. Each user has 
+a  unique  username  and  password  for  security.  Passwords  are  protected  to  keep  accounts  safe. 
+Users can only access the features that match their role (Student, Staff, or Admin). Admins can 
+add, edit, or remove users when needed. 
+2. Feedback Collection Module: 
+Students can see a list of their enrolled courses after logging in. Each course has a set of 
+feedback  questions  for  students  to  answer.  Students  can  submit their feedback  only  once  per 
+course  to  avoid multiple  entries.  The  feedback  is  saved  in  the  database  for  future  use.  A  status 
+shows  whether  the  feedback  is  completed  or  still  pending.  Once  submitted,  students  cannot 
+change their feedback. 
+3. Feedback Management Module: 
+Staff  can  create,  update,  or  remove  feedback  questions.  Each  course  has  different 
+feedback questions, managed by the assigned staff. When staff update the questions, students see 
+the changes immediately. This helps keep feedback relevant and useful for course improvement. 
+Only staff members with permission can make changes to the feedback questions. 
+4. Reporting & Analysis Module: 
+Admins  and  staff  can  see  feedback  results  in  bar  charts  for  easy  understanding.  The 
+system  tracks  how  many  students  have  submitted  feedback.  Admins  can  download  feedback 
+reports  in  Excel  or  PDF  format.  The  bar  chart  updates  automatically  as  more  students  submits 
+feedback. Staff can see feedback summaries for the courses they teach.  
+ 
+ 
+
+CHAPTER-4      IMPLEMENTATION 
+ 
+COURSE FEEDBACK SURVEY 29 
+5. Course & User Management Module:  
+Admins can add, update, or remove courses, departments, and user accounts. Each course 
+is assigned to a department and a staff member. This ensures that students give feedback for the 
+right  courses.  Students  can  enroll  in  courses,  and  the  system  keeps  track  of  them which helps 
+organize and manage the feedback process smoothly.  
+
+CHAPTER-5               TESTING 
+ 
+COURSE FEEDBACK SURVEY 30 
+5 Testing 
+Software Testing  
+SOFTWARE  TESTING  is  defined  as  an  activity  to  check  whether  the  actual  results 
+match  the  expected  results  and  to  ensure  that  the  software  system  is  Defect  free.  It  involves 
+execution  of  a  software  component  or  system  component  to  evaluate  one  or  more  properties  of 
+interest.  Software  testing  also  helps  to  identify  errors,  gaps  or  missing  requirements  in  contrary 
+to the actual requirements. It can be either done manually or using automated tools. Some prefer 
+saying  Software  testing  as  a  White  Box  and  Black  Box  Testing. In  simple  terms,  Software 
+Testing means Verification of Application Under Test (AUT).  
+Importance of Software Testing 
+Testing  is  important  because  software  bugs  could  be  expensive  or  even  dangerous. 
+Software bugs can potentially cause monetary and human loss  
+Types of Software Testing  
+Typically Testing is classified into three categories.  
+• Functional Testing  
+• Non-Functional Testing or Performance  
+• Testing Maintenance (Regression and Maintenance)  
+ 
+Functional Testing  
+• Unit Testing  
+• Integration Testing  
+• Smoke  
+• UAT (User Acceptance Testing) 
+•  Localization
+
+CHAPTER-5               TESTING 
+ 
+COURSE FEEDBACK SURVEY 31 
+• Globalization  
+• Interoperability 
+•  So, on 
+Non-Functional Testing  
+• Performance  
+• Endurance  
+• Load  
+• Volume  
+• Scalability  
+• Usability  
+• So, on  
+• Maintenance  
+• Regression  
+UNIT TESTING:  
+UNIT TESTING is a type of software testing where individual units or components of a 
+software  are  tested.  The  purpose  is  to  validate  that  each  unit  of  the  software  code  performs  as 
+expected.  Unit  Testing  is  done  during  the  development  (coding  phase)  of  an  application  by  the 
+developers.  Unit  Tests  isolate  a  section  of  code  and  verify  its  correctness.  A  unit  may  be  an 
+individual function, method, procedure, module, or object.  
+               In SDLC, STLC, V Model, Unit testing is first level of testing done before integration 
+testing. Unit testing is a White Box testing technique that is usually performed by the developer. 
+Though,  in  a  practical  world  due  to  time  crunch  or  reluctance  of  developers  to  tests,  QA 
+engineers also do unit testing.   
+
+CHAPTER-5               TESTING 
+ 
+COURSE FEEDBACK SURVEY 32 
+Why Unit Testing?  
+ Sometimes  software  developers  attempt  to  save  time  by  doing  minimal 
+unit  testing.  This  is  a  myth  because  skipping  on  unit  testing  leads  to  higher  Defect  fixing  costs 
+during  System  Testing,  Integration  Testing  and  even  Beta  Testing  after  the  application  is 
+completed. Proper unit testing done during the development stage saves both time and money in 
+the end. Here, are key reasons to perform unit testing. 
+• Unit tests help to fix bugs early in the development cycle and save costs.  
+• It  helps  the  developers  to  understand  the  code  base  and  enables  them  to  make 
+changes quickly.    
+• Good unit tests serve as project documentation. 
+• Unit  tests  help  with  code  re-use.  Migrate  both  your  code  and  your  tests  to  your 
+new project. Tweak the code until the tests run again.  
+ 
+Way to do Unit Testing  
+Unit Testing is of two types  
+• Manual  
+• Automated  
+Unit  testing  is  commonly  automated  but  may  still  be  performed  manually.  Software 
+Engineering does not favor one over the other but automation is preferred. A manual approach to 
+unit testing may employ a step-by-step instructional document.  
+Under the automated approach-  
+A  developer  writes  a  section  of  code  in  the  application  just  to  test  the  function.  They 
+would  later  comment  out  and  finally  remove  the  test  code  when  the application  is  deployed.  A 
+developer could also isolate the function to test it more rigorously. This is a more thorough unit 
+
+CHAPTER-5               TESTING 
+ 
+COURSE FEEDBACK SURVEY 33 
+testing  practice  that  involves  copy  and  paste  of  code  to  its  own  testing  environment  than  its 
+natural environment. Isolating the code helps in revealing unnecessary dependencies between the 
+code being tested and other units or data spaces in the product. These dependencies can then be 
+eliminated.  
+ A coder generally uses a Unit Test Framework to develop automated test cases. Using an 
+automation framework, the developer codes criteria into the test to verify  the correctness of the 
+code. During execution of the test cases, the framework logs failing test cases. Many frameworks 
+will  also  automatically  flag  and  report,  in  summary,  these  failed  test  cases.  Depending  on  the 
+severity of a failure, the framework may halt subsequent testing.  
+The workflow of Unit Testing is 1) Create Test Cases 2) Review/Rework 3) Baseline 4) Execute 
+Test Cases.  
+Unit Testing Advantage  
+looking to learn what functionality is provided by a unit and how to use it can look at the 
+unit tests to gain a basic understanding of the unit API.  
+• Unit testing allows the programmer to refactor code at a later date, and make sure 
+the  module  still works  correctly  (i.e.  Regression  testing).  The  procedure  is  to 
+write test cases for all functions and methods so that whenever a change causes a 
+fault, it can be quickly identified and fixed.  
+• Due  to  the  modular  nature  of  the  unit  testing,  we  can  test  parts  of  the  project 
+without waiting for others to be completed.  
+ 
+Unit Testing Disadvantages  
+• Unit testing can't be expected to catch every error in a program. It is not possible 
+to evaluate all execution paths even in the most trivial programs  
+• Unit testing by its very nature focuses on a unit of code. Hence it can't catch. 
+• integration errors or broad system level errors.  
+• It's  recommended unit testing be used in conjunction with other testing activities
+
+CHAPTER-5               TESTING 
+ 
+COURSE FEEDBACK SURVEY 34 
+Unit Testing Best Practices  
+• Unit Test cases should be independent. In case of any enhancements or change in 
+requirements, unit test cases should not be affected.  
+• Test only one code at a time.  
+• Follow clear and consistent naming conventions for your unit tests  
+• In  case  of  a  change  in  code  in  any  module,  ensure  there  is  a  corresponding  unit 
+Test  Case  for  the  module,  and  the  module  passes  the  tests  before  changing  the 
+implementation  
+• Bugs  identified  during  unit  testing  must  be  fixed  before  proceeding  to  the  next 
+phase in SDLC  
+• Adopt  a  "test  as  your  code"  approach.  The  more  code  you  write  without  testing, 
+the more paths you have to check for errors.  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+CHAPTER-5               TESTING 
+ 
+COURSE FEEDBACK SURVEY 35 
+Test Case Scenario 
+1. Test Case Scenario for Login Page 
+ID Test Steps Test Data Expected 
+Result 
+Actual 
+Result 
+Result 
+(Pass/Fail) 
+L01 Enter 
+correct 
+registration 
+number & 
+password, 
+Click Login 
+Valid 
+registration 
+number & 
+password 
+Redirects to 
+student 
+dashboard 
+As Expected Pass 
+L02 Enter 
+correct 
+registration 
+number & 
+incorrect 
+password, 
+Click Login 
+Valid 
+registration 
+number & 
+invalid 
+password 
+Displays 
+"Incorrect 
+Password" 
+message 
+As Expected Pass 
+L03 Enter 
+incorrect 
+registration 
+number & 
+correct 
+password, 
+Click Login 
+Invalid 
+registration 
+number & 
+valid 
+password 
+Displays 
+"User Not 
+Found" 
+message 
+As Expected Pass 
+L04 Leave fields 
+empty, 
+Click Login 
+Empty 
+registration 
+number & 
+password 
+Displays 
+"Fields 
+Required" 
+message 
+As Expected Pass 
+ 
+
+CHAPTER-5               TESTING 
+ 
+COURSE FEEDBACK SURVEY 36 
+2. Test Case Scenario for User Registration Page 
+ID Test Step Expected 
+Result 
+Actual Result Result 
+(Pass/Fail) 
+U01 Click Register 
+button 
+Opens 
+registration 
+page 
+As Expected Pass 
+U02 Enter valid 
+user details 
+User can enter 
+details 
+As Expected Pass 
+U03 Click Submit User details 
+saved in 
+database 
+As Expected Pass 
+U04 Click Update User details 
+updated 
+successfully 
+As Expected Pass 
+U05 Click Delete User details 
+deleted from 
+database 
+As Expected Pass 
+ 
+ 
+ 
+ 
+ 
+ 
+
+CHAPTER-5               TESTING 
+ 
+COURSE FEEDBACK SURVEY 37 
+3. Test Case Scenario for Student Feedback Submission 
+ID Test Step Expected 
+Result 
+Actual Result Result 
+(Pass/Fail) 
+F01 Login as 
+student 
+Student 
+dashboard 
+opens 
+As Expected Pass 
+F02 Click on a 
+course 
+Feedback form 
+appears 
+As Expected Pass 
+F03 Submit 
+feedback 
+Feedback 
+saved in 
+database 
+As Expected Pass 
+F04 Submit 
+feedback again 
+Displays 
+"Feedback 
+Already 
+Submitted" 
+message 
+As Expected Pass 
+F05 Check 
+feedback 
+summary 
+Feedback 
+statistics 
+displayed 
+correctly 
+As Expected Pass 
+
+CHAPTER-5               TESTING 
+ 
+COURSE FEEDBACK SURVEY 38 
+4. Test Case Scenario for Admin & Staff Management 
+ID Test Step Expected 
+Result 
+Actual Result Result 
+(Pass/Fail) 
+A01 Login as 
+Admin 
+Admin 
+dashboard 
+opens 
+As Expected Pass 
+A02 Add new 
+course with 
+staff 
+assignment 
+Course added 
+to database 
+As Expected Pass 
+A03 Edit course 
+details 
+Course details 
+updated 
+successfully 
+As Expected Pass 
+A04 Delete a course Course 
+removed from 
+database 
+As Expected Pass 
+A05 Generate 
+feedback report 
+Report 
+downloads as 
+PDF/Excel 
+As Expected Pass 
+ 
+
+CHAPTER-5               TESTING 
+ 
+COURSE FEEDBACK SURVEY 39 
+5. Test Case Scenario for Navigation & UI 
+Step Step Details Expected 
+Result 
+Actual Result Result 
+(Pass/Fail) 
+1 Click 
+"Courses" in 
+navigation bar 
+Redirects to list 
+of courses 
+As Expected Pass 
+2 Click 
+"Feedback 
+Reports" 
+Opens 
+feedback 
+summary page 
+As Expected Pass 
+3 Click "Logout" User is logged 
+out and 
+redirected to 
+login page 
+As Expected Pass 
+ 
+ 
+ 
+
+CHAPTER-6                 CONCLUSION 
+ 
+COURSE FEEDBACK SURVEY 40 
+6 Conclusion 
+ 
+                  The  Course  Feedback  System  is  a  simple  and  effective  way  to  collect  and  analyze 
+student feedback. It replaces manual feedback collection with a digital system that is faster, more 
+organized, and easier to  use. For staff  and administrators, the system makes it easier to manage 
+courses, track feedback submissions, and analyze responses using bar charts and reports. 
+  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+CHAPTER-7      FUTURE ENHANCEMENT 
+ 
+COURSE FEEDBACK SURVEY 41 
+7 Future Enhancement 
+ The  Course  Feedback  System  can  be  improved  further  with  new  features  to 
+make it more efficient and user-friendly. Some possible future enhancements include: 
+ Automated Reminders – Send email or SMS reminders to students who have not 
+submitted feedback. 
+ Advanced  Data  Analysis – Use  AI-based  analytics  to  find  patterns  in  student 
+feedback and suggest improvements. 
+ Mobile App Integration – Develop a mobile app so students and staff can access 
+the system from their phones. 
+ Multiple  Feedback  Types – Allow  different  types  of  feedback,  such  as  ratings, 
+text comments, and video/audio responses. 
+ Customizable  Reports – Let  admins  generate  detailed  reports  with  filters  for 
+specific courses, semesters, or departments.   
+ Multi-Language  Support – Enable  the  system  to  be  used in  different  languages 
+for a better user experience. 
+
+             APPENDIX 
+ 
+COURSE FEEDBACK SURVEY 42 
+SAMPLE CODING 
+Login.php 
+<?php 
+ session_start(); 
+ include 'config.php'; 
+ if($_SERVER["REQUEST_METHOD"]=="POST") 
+ { 
+  $username = $_POST['username']; 
+  $password = $_POST['password']; 
+  $query = "SELECT * FROM users WHERE username='$username'"; 
+  $result = mysqli_query($conn,$query); 
+  if($result && mysqli_num_rows($result)>0) 
+  { 
+   $user = mysqli_fetch_assoc($result); 
+   if(strcmp($password,$user['password'])==0) 
+   { 
+    $_SESSION['username'] = $user['username']; 
+    $_SESSION['role'] = $user['role']; 
+    $_SESSION['semester'] = $user['semester']; 
+    if($user['role'] == 'admin') 
+    { 
+     header("Location: a1.php"); 
+    } 
+    elseif($user['role'] == 'staff') 
+    { 
+     header("Location: admin1.php"); 
+    } 
+    else 
+    {
+
+             APPENDIX 
+ 
+COURSE FEEDBACK SURVEY 43 
+     header("Location:student.php"); 
+    } 
+   } 
+   else 
+   { 
+    echo "Invalid password!"; 
+   } 
+  } 
+  else 
+  { 
+   echo "User not found!"; 
+  } 
+ } 
+?> 
+ 
+<!DOCTYPE html> 
+<html> 
+ <head> 
+  <title>Login</title> 
+  <style> 
+    
+  </style> 
+ </head> 
+ <body background = "College-Back.jpg"> 
+  <header>Course Feedback Survey</header> 
+  <center><form method="POST" action=""> 
+   <h2>LOGIN</h2> 
+   <table border="0" cellpadding="5" cellspacing="5"> 
+   <center> 
+   <tr>
+
+             APPENDIX 
+ 
+COURSE FEEDBACK SURVEY 44 
+   <th><label><b>USERNAME</b></label></th> 
+   <td><input type="text" name="username" required></td> 
+   </tr> 
+   <tr> 
+   <th><label><b>PASSWORD</b></label></th> 
+   <td><input type="password" name="password" required></td> 
+   </tr> 
+   </center></table> 
+   <button type="submit">Login</button> 
+  </center></form> 
+ </body> 
+</html> 
+ 
+Style.css 
+body{ 
+    margin: 0; 
+    padding: 0; 
+    font-family: Arial,sans-seif; 
+    background-color: lightblue; 
+    color: #333; 
+   } 
+ 
+   <!-- /* Header Style */ --> 
+   header{ 
+    background-color: #455201; 
+    color: white; 
+    padding: 40px; 
+    font-size: 28px; 
+    text-align: center; 
+   }
+
+             APPENDIX 
+ 
+COURSE FEEDBACK SURVEY 45 
+ 
+   <!-- /* Form Styles */ --> 
+   form{ 
+    width: 30%; 
+    margin: 150px auto; 
+    padding: 10px; 
+    background: #fff; 
+    border: 50px solid rgb(30, 99, 226); 
+    border-radius: 250px; 
+    box-shadow: 0px 4px 6px rgba(0,0,0,0.1); 
+    opacity: 0.7; 
+    color: blue;     
+   } 
+   form h2{ 
+    text-align:center; 
+    margin-bottom: 20px; 
+    font-weight: bold; 
+    font-size: 28px; 
+   } 
+   form label{ 
+    font-size: 20px; 
+    margin: 10px 0 5px; 
+    display: block; 
+   } 
+   form input,form select,form button{ 
+    width: 90%; 
+    padding: 10px; 
+    margin: 5px 0 15px; 
+    border: 1px solid #ddd; 
+    border-radius: 10px; 
+
+             APPENDIX 
+ 
+COURSE FEEDBACK SURVEY 46 
+   } 
+   form button{ 
+    background-color: #007BFF; 
+    width: 15%; 
+    color: white; 
+    font-weight: bold; 
+    border: none; 
+    cursor: pointer; 
+   } 
+   form button:hover{ 
+    background-color: #0056b3; 
+   } 
+ 
+   <!-- /* Table Styles */ --> 
+   table{ 
+    width: 80%; 
+    margin: 20px auto; 
+    border-collapse: collapse; 
+   } 
+   table th,table td{ 
+    <!-- /* border: 1px solid #ddd; */ --> 
+    <!-- /* padding: 10px; */ --> 
+    text-align:center; 
+     
+   } 
+   table th{ 
+    <!-- /* background-color: #0d5bec; */ --> 
+    color: black; 
+     
+   }
+
+             APPENDIX 
+ 
+COURSE FEEDBACK SURVEY 47 
+   table td{ 
+    background-color: #f9f9f9; 
+   } 
+   table td a{ 
+    color: #0d5bec; 
+    text-decoration: none; 
+    font-weight: bold; 
+   } 
+   table td a:hover{ 
+    text-decoration: underline; 
+   } 
+ 
+   <!-- /* Button Links */ --> 
+   button.add-btn{ 
+    display: block; 
+    margin: 20px auto; 
+    background-color: #28a745; 
+    color: white; 
+    padding: 10px 15px; 
+    border: none; 
+    border-radius: 5px; 
+    text-align: center; 
+    cursor: pointer; 
+    font-size: 16px; 
+   } 
+   button.add-btn:hover{ 
+    background-color: #218838; 
+   } 
+ 
+
+             APPENDIX 
+ 
+COURSE FEEDBACK SURVEY 48 
+add_question.php 
+<?php 
+    session_start(); 
+    include 'config.php'; 
+    if($_SESSION['role'] != 'staff'){ 
+        header("Location: login.php"); 
+    } 
+    if ($_SERVER["REQUEST_METHOD"] == "POST"){ 
+        $semester = $_POST['sem']; 
+        $id = $_POST['id']; 
+  $cid = $_POST['cid']; 
+        $question_text = $_POST['question_text']; 
+        $query = "INSERT INTO questions(id,semester,question_text,courseid) 
+VALUES('$id','$semester','$question_text','$cid')"; 
+        if (mysqli_query($conn,$query)) { 
+            echo "Question added successfully!"; 
+   header("Location: admin3.php"); 
+        }else { 
+            echo "Error: ". mysqli_error($conn); 
+        } 
+    } 
+?> 
+ 
+<!DOCTYPE html> 
+<html> 
+    <head> 
+        <title>Add Question</title> 
+        <link rel = "stylesheet" href="style.css"> 
+    </head> 
+    <body>
+
+             APPENDIX 
+ 
+COURSE FEEDBACK SURVEY 49 
+        <form method="POST" action=""> 
+            <h2>Add question</h2> 
+   <table border="0"> 
+   <tr> 
+            <td><label>ID</label></td> 
+            <td><input type="text" name="id" required></td> 
+   </tr> 
+   <tr> 
+            <td><label>Course ID</label></td> 
+            <td><input type="text" name="cid" value="<?php echo 
+$_SESSION['selected_course_id']; ?>" required></td> 
+   </tr> 
+   <tr> 
+   <td><label>Semester</label></td> 
+            <td><input type="text" name="sem" value="<?php echo $_SESSION['semester']; ?>" 
+required></td> 
+   </tr> 
+   <tr> 
+            <td><label>Question</label></td> 
+            <td><input type="text" name="question_text" required></td> 
+   </tr> 
+   </table> 
+            <center><button type="submit">Add Question</button> 
+        </form> 
+    </body> 
+</html> 
+ 
+ 
+ 
+
+             APPENDIX 
+ 
+COURSE FEEDBACK SURVEY 50 
+A.2 SCREEN SHOTS 
+ 
+ 
+A.2.1 Login page 
+ 
+ 
+A.2.2 Admin page 
+ 
+ 
+
+             APPENDIX 
+ 
+COURSE FEEDBACK SURVEY 51 
+ 
+ 
+A.2.3 Staff page 
+ 
+ 
+A.2.4 Course question table 
+ 
+ 
+ 
+
+             APPENDIX 
+ 
+COURSE FEEDBACK SURVEY 52 
+ 
+A.2.5 Add question 
+ 
+ 
+ 
+A.2.6 Student page 
+ 
+ 
+
+             APPENDIX 
+ 
+COURSE FEEDBACK SURVEY 53 
+ 
+ 
+A.2.7 Course table 
+ 
+ 
+A.2.8 Student table 
+ 
+ 
+ 
+ 
+
+              BIBLIOGRAPHY 
+ 
+COURSE FEEDBACK SURVEY 54 
+ 
+BIBLIOGRAPHY  
+ Referred Books  
+➢ "HTML and CSS: Design and Build Websites" – Jon Duckett. 
+➢ "PHP and MySQL Web Development" – Luke Welling, Laura Thomson. 
+➢ "Modern PHP: New Features and Good Practices" – Josh Lockhart. 
+➢ “Professional PHP6” – Ed Lecky-Thompson, Steven D. Nowicki, and Thomas Myer.  
+ 
+WEBLIOGRAPHY  
+ Referred Websites  
+➢ www.phptutorial.codepoint.net  
+➢ www.tuxradar.com/practicalphp  
+➢ www.makeuseof.com  
+➢ www. php.net  
+➢ www.mysql.com  
+➢ www.dbninja.com  
+➢ www.w3schools.com 
+➢ www.apachefriends.org 
+➢ www.tutorialspoint.com 
+➢ www.mysqltutorial.org 

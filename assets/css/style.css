@@ -1,0 +1,342 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap');
+
+:root {
+  --bg-dark: #070b19;
+  --bg-card: rgba(20, 25, 45, 0.6);
+  --glass-border: rgba(255, 255, 255, 0.1);
+  --neon-blue: #00f2fe;
+  --neon-purple: #4facfe;
+  --text-main: #f8fafc;
+  --text-muted: #a1a1aa;
+  --success: #10b981;
+  --danger: #f43f5e;
+  --warning: #f59e0b;
+
+  /* Bootstrap theme overrides to prevent default white backgrounds and dark text */
+  --bs-body-bg: #070b19 !important;
+  --bs-body-color: #f8fafc !important;
+  --bs-secondary-color: #a1a1aa !important;
+  --bs-secondary-bg: rgba(20, 25, 45, 0.6) !important;
+  --bs-tertiary-color: #71717a !important;
+  
+  --bs-table-bg: transparent !important;
+  --bs-table-color: #f8fafc !important;
+  --bs-table-hover-color: #f8fafc !important;
+  --bs-table-hover-bg: rgba(255, 255, 255, 0.05) !important;
+  --bs-table-border-color: rgba(255, 255, 255, 0.1) !important;
+  --bs-table-striped-color: #f8fafc !important;
+  --bs-table-striped-bg: rgba(255, 255, 255, 0.02) !important;
+}
+
+.text-muted, .text-secondary {
+  color: var(--text-muted) !important;
+}
+
+body {
+  font-family: 'Outfit', sans-serif;
+  background-color: var(--bg-dark);
+  color: var(--text-main);
+  min-height: 100vh;
+  margin: 0;
+  position: relative;
+  overflow-x: hidden;
+}
+
+/* Futuristic Animated Background Grid / Glows */
+body::before, body::after {
+  content: '';
+  position: fixed;
+  border-radius: 50%;
+  filter: blur(100px);
+  z-index: -1;
+}
+
+body::before {
+  width: 400px;
+  height: 400px;
+  background: rgba(79, 172, 254, 0.2);
+  top: -100px;
+  left: -100px;
+}
+
+body::after {
+  width: 300px;
+  height: 300px;
+  background: rgba(0, 242, 254, 0.2);
+  bottom: -50px;
+  right: -50px;
+}
+
+/* Glassmorphism Classes */
+.glass-panel {
+  background: var(--bg-card);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid var(--glass-border);
+  border-radius: 16px;
+  box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+  transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+}
+
+.glass-panel:hover {
+  border-color: rgba(79, 172, 254, 0.4);
+  box-shadow: 0 8px 32px 0 rgba(79, 172, 254, 0.15);
+}
+
+/* Futuristic Inputs */
+.form-control, .form-select {
+  background: rgba(255, 255, 255, 0.03) !important;
+  border: 1px solid var(--glass-border) !important;
+  color: var(--text-main) !important;
+  border-radius: 8px;
+  padding: 12px 16px;
+  transition: all 0.3s ease;
+}
+
+.form-control:focus, .form-select:focus {
+  background: rgba(255, 255, 255, 0.05) !important;
+  border-color: var(--neon-blue) !important;
+  box-shadow: 0 0 10px rgba(0, 242, 254, 0.3) !important;
+}
+
+.form-select option {
+  background-color: var(--bg-dark);
+  color: var(--text-main);
+}
+
+.form-control::placeholder, .form-select::placeholder {
+  color: var(--text-muted) !important;
+  opacity: 0.7;
+}
+
+.input-group-text {
+  background-color: rgba(255, 255, 255, 0.02) !important;
+  border-color: var(--glass-border) !important;
+  color: var(--text-muted) !important;
+}
+
+/* Buttons */
+.btn-neon {
+  background: linear-gradient(135deg, var(--neon-purple) 0%, var(--neon-blue) 100%);
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  padding: 10px 24px;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 15px rgba(79, 172, 254, 0.4);
+}
+
+.btn-neon:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(0, 242, 254, 0.6);
+  color: #fff;
+}
+
+.btn-neon-outline {
+  background: transparent;
+  color: var(--neon-blue);
+  border: 2px solid var(--neon-blue);
+  border-radius: 8px;
+  padding: 8px 22px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.btn-neon-outline:hover {
+  background: rgba(0, 242, 254, 0.1);
+  box-shadow: 0 0 15px rgba(0, 242, 254, 0.4);
+  color: #fff;
+}
+
+/* Typography */
+h1, h2, h3, h4, h5, h6 {
+  color: var(--text-main);
+  font-weight: 600;
+  margin-bottom: 1rem;
+}
+
+.text-gradient {
+  background: linear-gradient(135deg, var(--neon-purple), var(--neon-blue));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  display: inline-block;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: var(--bg-dark);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--neon-purple);
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--neon-blue);
+}
+
+/* Navbar overrides */
+.navbar-glass {
+  background: rgba(10, 15, 29, 0.8);
+  backdrop-filter: blur(20px);
+  border-bottom: 1px solid var(--glass-border);
+}
+
+.navbar-brand {
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+/* Badges */
+/* Glass Badges - uniform sizing */
+.badge-glass-success, .badge-glass-warning, .badge-glass-info, .badge-glass-danger {
+  padding: 6px 14px;
+  border-radius: 20px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.75rem;
+  font-weight: 600;
+  min-width: 100px;
+  text-align: center;
+  white-space: nowrap;
+}
+.badge-glass-success {
+  background: rgba(16, 185, 129, 0.15);
+  color: var(--success);
+  border: 1px solid rgba(16, 185, 129, 0.3);
+}
+.badge-glass-warning {
+  background: rgba(245, 158, 11, 0.15);
+  color: var(--warning);
+  border: 1px solid rgba(245, 158, 11, 0.3);
+}
+.badge-glass-info {
+  background: rgba(0, 242, 254, 0.15);
+  color: var(--neon-blue);
+  border: 1px solid rgba(0, 242, 254, 0.3);
+}
+.badge-glass-danger {
+  background: rgba(244, 63, 94, 0.15);
+  color: var(--danger);
+  border: 1px solid rgba(244, 63, 94, 0.3);
+}
+
+/* Button & Actions Styling Overrides */
+.btn {
+  border-radius: 8px !important;
+  font-weight: 600 !important;
+  letter-spacing: 0.5px !important;
+  transition: all 0.3s ease !important;
+}
+
+/* Uniform rectangular action buttons - same width for Edit & Delete */
+.btn-action-edit, .btn-action-delete {
+  width: 85px !important;
+  height: 32px !important;
+  padding: 0 10px !important;
+  border-radius: 8px !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  gap: 5px !important;
+  transition: all 0.3s ease !important;
+  font-size: 0.78rem !important;
+  font-weight: 600 !important;
+  cursor: pointer !important;
+  white-space: nowrap !important;
+  margin: 3px 0 !important;
+}
+
+.btn-action-edit {
+  border: 1px solid rgba(0, 242, 254, 0.4) !important;
+  color: var(--neon-blue) !important;
+  background: rgba(0, 242, 254, 0.08) !important;
+}
+.btn-action-edit:hover {
+  background: rgba(0, 242, 254, 0.2) !important;
+  border-color: var(--neon-blue) !important;
+  color: #fff !important;
+  box-shadow: 0 0 12px rgba(0, 242, 254, 0.4);
+}
+
+.btn-action-delete {
+  border: 1px solid rgba(244, 63, 94, 0.4) !important;
+  color: var(--danger) !important;
+  background: rgba(244, 63, 94, 0.08) !important;
+}
+.btn-action-delete:hover {
+  background: rgba(244, 63, 94, 0.25) !important;
+  border-color: var(--danger) !important;
+  color: #fff !important;
+  box-shadow: 0 0 12px rgba(244, 63, 94, 0.4);
+}
+
+/* Standard sized rectangular buttons - uniform across site */
+.btn-neon {
+  min-width: 120px;
+  height: 40px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  white-space: nowrap;
+}
+.btn-neon-outline {
+  min-width: 100px;
+  height: 40px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  white-space: nowrap;
+}
+.btn-neon.btn-sm, .btn-neon-outline.btn-sm {
+  min-width: 100px;
+  height: 36px;
+  font-size: 0.82rem;
+}
+
+/* Table overrides */
+.table, .table-glass {
+  --bs-table-bg: transparent !important;
+  --bs-table-color: var(--text-main) !important;
+  color: var(--text-main) !important;
+  border-color: var(--glass-border) !important;
+}
+
+.table > :not(caption) > * > *, 
+.table-glass > :not(caption) > * > * {
+  background-color: transparent !important;
+  color: var(--text-main) !important;
+  border-color: var(--glass-border) !important;
+}
+
+.table th, .table-glass th {
+  border-bottom: 1px solid rgba(255,255,255,0.2) !important;
+  color: var(--text-muted) !important;
+  font-weight: 600 !important;
+}
+
+.table td, .table-glass td {
+  border-bottom: 1px solid rgba(255,255,255,0.05) !important;
+  vertical-align: middle;
+}
+
+.table tbody tr, .table-glass tbody tr {
+  transition: background 0.2s ease;
+}
+
+.table tbody tr:hover, .table-glass tbody tr:hover {
+  background: rgba(255,255,255,0.02) !important;
+}
+
+/* Utility */
+.glow-icon {
+  color: var(--neon-blue);
+  filter: drop-shadow(0 0 8px rgba(0, 242, 254, 0.6));
+}
